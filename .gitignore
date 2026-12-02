@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+
+# Environment variables
+.env
+.env.local
+Backend/.env
+Frontend/.env
+Frontend/.env.local
+
+# Vercel
+.vercel/
+Backend/.vercel/
+Frontend/.vercel/
+
+# Build outputs
+Frontend/dist/
+
+# Reference docs & generated deliverables
+HOUSE RENT APP .docx
+Submissions/
